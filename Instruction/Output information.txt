@@ -1,0 +1,9 @@
+Use two terminals, in the first one type command:
+(1) cd Vitals_tracker/Backend
+(2) ..\venv\Scripts\activate
+(3) uvicorn app.main:app --reload --port 8000
+
+
+in the second terminal type command:
+(1) cd Vitals_tracker
+(2) npm run dev
